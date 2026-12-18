@@ -9,7 +9,11 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "next": "16.4.0",
+    "@tailwindcss/postcss": "^4.3.3",
+    "framer-motion": "^14.4.0",
+    "lucide-react": "^1.59.0",
+    "next": "^16.5.1",
+    "postcss": "^8.5.29",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
@@ -19,7 +23,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.0",
+    "eslint-config-next": "^16.5.1",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
